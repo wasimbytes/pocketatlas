@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Richest Man in Babylon, one page</title>
+<meta name="description" content="The Richest Man in Babylon on one page: Arkad's story, the seven cures for a lean purse and what to question. A Pocket Atlas book summary, in our own words.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a friendly money explainer from the Pocket Atlas videos; plain words, short lines.
+   IDEA: the clay tablet from the video: ten coins on it, one set aside in a jar.
+   PICTURE: a clay tablet with nine copper coins in a row, the tenth (gold) dropping into a jar.
+   COLOUR and TYPE: the channel's gouache palette: sky teal ground, deep teal ink, tomato and mustard accents, clay; Jost (Futura-like).
+   LAYOUT: sky band with title and tablet, then the story, the seven cures as steps of Arkad's journey, what to question, the one question. */
+:root{color-scheme:light dark;
+--sky:light-dark(#9cc9bd,#173431);--bg:light-dark(#fbf2dc,#10201e);--card:light-dark(#fffaf0,#1a2e2b);
+--ink:light-dark(#1d1a17,#f5e8c8);--teal:light-dark(#244e4a,#9cc9bd);--soft:light-dark(#5a5048,#c9bfa8);
+--tomato:light-dark(#c2401f,#ef7a5c);--mustard:#e9ae34;--line:light-dark(#e3d3ad,#2c4743)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Jost,Futura,"Avenir Next",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--teal);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--tomato);outline-offset:3px;border-radius:6px}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+.hero{background:var(--sky)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,4vw,56px);align-items:center}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 14px;color:var(--teal);font-weight:700;text-wrap:balance}
+h2{font-size:clamp(26px,3vw,34px);line-height:1.1;margin:0 0 12px;color:var(--teal);text-wrap:balance}
+h3{font-size:20px;line-height:1.25;margin:0 0 6px;color:var(--ink)}
+.lede{font-size:19px;margin:0 0 18px;max-width:34ch}
+.meta{font-size:15px;color:var(--teal);margin:0}
+.board{width:100%;height:auto;display:block}
+.board text{font-family:Jost,Futura,sans-serif}
+.prose{max-width:68ch}
+blockquote{margin:18px 0;padding:10px 0 10px 18px;border-left:4px solid var(--tomato);font-size:20px;font-weight:500;max-width:44ch}
+blockquote cite{display:block;font-size:14px;font-style:normal;color:var(--soft);font-weight:400;margin-top:4px}
+.lessons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:22px}
+.lesson{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.lesson .n{font-weight:700;color:var(--tomato);font-size:15px;margin:0 0 2px}
+.lesson p{margin:0}
+.lesson .ex{margin-top:10px;color:var(--soft);font-size:15px}
+.question{background:var(--teal);color:var(--bg);border-radius:18px;padding:clamp(22px,4vw,40px)}
+.question h2{color:var(--bg)}
+.question p{font-size:clamp(22px,3vw,30px);line-height:1.25;margin:0;font-weight:500;max-width:28ch}
+.checks{display:grid;gap:14px;margin:18px 0 0;padding:0;list-style:none}
+.checks li{border-left:4px solid var(--mustard);padding:4px 0 4px 14px;max-width:70ch}
+footer{border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
+footer .links{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0 0 12px}
+footer a{display:inline-flex;min-height:44px;align-items:center}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.lede{max-width:none}}
+@media(max-width:600px){.lessons{grid-template-columns:minmax(0,1fr)}body{font-size:16px}}
+@media(prefers-reduced-motion:no-preference){.kept{animation:drop 3.6s ease-in-out infinite}
+@keyframes drop{0%,30%{transform:translate(0,0)}60%,100%{transform:translate(0,64px)}}}
+</style>
+</head>
+<body>
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>The Richest Man in Babylon on one page</h1>
+      <p class="lede">Arkad's story, the seven cures for a lean purse, and the parts worth questioning, in our own words.</p>
+      <p class="meta">From George S. Clason's parable (first published as pamphlets in 1926) · A Pocket Atlas book summary</p>
+    </div>
+    <svg class="board" viewBox="0 0 640 400" role="img" aria-labelledby="bt bd">
+      <title id="bt">One coin in ten</title>
+      <desc id="bd">A clay tablet with ten coins. Nine copper coins stay in a row to be spent; the tenth, a gold coin, drops into a clay jar to be kept.</desc>
+      <defs>
+        <g id="cu"><circle r="17" fill="#9a5d31"/><circle cx="-1" cy="-1" r="14" fill="#c07a45"/></g>
+        <g id="au"><circle r="19" fill="#c98a22"/><circle cx="-1" cy="-1" r="16" fill="#e9ae34"/><circle cx="-5" cy="-5" r="5" fill="#f7d77a"/></g>
+      </defs>
+      <rect x="22" y="40" width="470" height="300" rx="16" fill="#244e4a" opacity=".18" transform="translate(6 8)"/>
+      <rect x="22" y="40" width="470" height="300" rx="16" fill="#c99a66"/>
+      <rect x="452" y="44" width="36" height="292" rx="10" fill="#a87a4c"/>
+      <text x="48" y="92" font-size="24" font-weight="700" fill="#5a3a22">A part of all you earn</text>
+      <text x="48" y="124" font-size="24" font-weight="700" fill="#5a3a22">is yours to keep.</text>
+      <text x="48" y="150" font-size="14" fill="#5a3a22">Algamish to Arkad, in Clason's 1926 text</text>
+      <use href="#cu" x="64" y="230"/><use href="#cu" x="108" y="230"/><use href="#cu" x="152" y="230"/><use href="#cu" x="196" y="230"/><use href="#cu" x="240" y="230"/>
+      <use href="#cu" x="284" y="230"/><use href="#cu" x="328" y="230"/><use href="#cu" x="372" y="230"/><use href="#cu" x="416" y="230"/>
+      <text x="48" y="300" font-size="18" fill="#5a3a22">Nine to live on</text>
+      <path d="M560 156 L560 222" stroke="#c2401f" stroke-width="4" fill="none" stroke-dasharray="7 7"/>
+      <g class="kept"><use href="#au" x="560" y="130"/></g>
+      <path d="M506 250 h108 l12 30 v74 h-132 v-74z" fill="#8f6440"/>
+      <rect x="508" y="234" width="104" height="20" rx="4" fill="#6b4a33"/>
+      <text x="560" y="318" font-size="18" font-weight="700" fill="#fbf2dc" text-anchor="middle">1 in 10</text>
+    </svg>
+  </div>
+</header>
+
+<main>
+<section class="band">
+  <div class="wrap prose">
+    <h2>The story in thirty seconds</h2>
+    <p>It's a parable, not history. George S. Clason wrote it in the 1920s as a set of thrift pamphlets set in ancient Babylon, and banks and insurance companies handed them out in large numbers.</p>
+    <p>Arkad is a poor young scribe who carves clay tablets in the hall of records, and every coin he earns is spent. When Algamish, a rich moneylender, needs a long law copied in a hurry, Arkad strikes a bargain: he'll carve all night if Algamish tells him how to get rich. At sunrise the tablets are done, and Algamish keeps his word.</p>
+    <blockquote>"A part of all you earn is yours to keep."<cite>Algamish, in Clason's 1926 text</cite></blockquote>
+    <p>Arkad keeps one coin in ten. He loses his first year's savings to a brickmaker who comes back from the sea with glass instead of jewels. He spends his second year's interest on feasts. Then he lets his savings earn, and their earnings earn too. Within a few years Algamish makes him a partner, and the poor scribe becomes the richest man in Babylon.</p>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>The seven cures for a lean purse</h2>
+    <p class="prose">Later in the book the king asks Arkad to teach the city. His lessons are the steps he took himself. The headings are Clason's; the rest is our summary.</p>
+    <div class="lessons" id="lessons"></div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap prose">
+    <h2>What to question</h2>
+    <ul class="checks">
+      <li><strong>It's a parable.</strong> Arkad, Algamish and their Babylon are Clason's inventions. The city is a stage for the lessons, not a history of how Babylonians handled money.</li>
+      <li><strong>Ten percent is a floor, not a magic number.</strong> Clason's own words say it "should be not less than a tenth" and "can be as much more as you can afford." What fits depends on your income and costs.</li>
+      <li><strong>"Safe" investments looked different in 1926.</strong> Arkad lends to a shieldmaker for a fixed return. Today, cash, bonds, funds and their fees and taxes vary by country. Treat the principle (let savings earn, check who you trust), not the loan, as the lesson.</li>
+      <li><strong>The debt plan is gentle.</strong> In a later story, "The Clay Tablets from Babylon", Dabasir keeps one-tenth, lives on seven-tenths and pays two-tenths to the people he owes. With today's high-interest debt, which bill you pay first can matter more than the parable shows.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap question">
+    <h2>The one question to keep</h2>
+    <p>When your next pay arrives: what did you pay yourself first?</p>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <p class="links">
+      <a href="https://www.youtube.com/@pocketatlasmoney">Watch the story on YouTube</a>
+      <a href="https://www.instagram.com/pocketatlashq/">Instagram</a>
+      <a href="https://www.facebook.com/pocketatlas.money">Facebook</a>
+    </p>
+    <p>Book summary, not financial advice. Written in our own words from <em>The Richest Man in Babylon</em> by George S. Clason; short quotes are from the original 1926 text, which is in the public domain in the United States. Pocket Atlas is not affiliated with any publisher of the book. Checked against the 1926 text in December 2026.</p>
+  </div>
+</footer>
+
+<script>
+{
+  const cures = [
+    ["Start thy purse to fattening", "Keep at least one coin in ten before you spend anything. Clason's Arkad found he missed it less than he expected.", "\"For every ten coins thou placest within thy purse take out for use but nine.\""],
+    ["Control thy expenditures", "Spending grows to match whatever you earn unless you push back. Write down what you want, keep what you need, live on the other nine-tenths and cross out the rest.", "Arkad tells his students to engrave each wish on clay, then strike out what the nine cannot cover."],
+    ["Make thy gold multiply", "Savings that sit still earn nothing. Put them where they earn, and leave the earnings in so they earn too.", "Arkad ate \"the children of your savings\" at feasts until Algamish told him to stop."],
+    ["Guard thy treasures from loss", "Protect the principal first. Take advice only from people who know the thing you're investing in.", "His first year's savings went with a brickmaker who bought glass instead of jewels."],
+    ["Own thy own home", "Clason's fifth cure is to make your dwelling a profitable investment: pay toward a home you own instead of rent that buys nothing.", "Arkad's Babylon has land inside the walls and moneylenders who help families build."],
+    ["Insure a future income", "Plan now for the years when you can't work, and for your family if you're gone.", "A sandal maker who saves two pieces of silver a week grows a sum to live on."],
+    ["Increase thy ability to earn", "Get better at your work. More skill means more pay and more to save.", "As a young scribe, Arkad made himself one of the fastest carvers in the hall."]
+  ];
+  document.getElementById("lessons").innerHTML = cures.map(([t, p, ex], i) =>
+    `<article class="lesson"><p class="n">Cure ${i + 1}</p><h3>${t}</h3><p>${p}</p><p class="ex">${ex}</p></article>`).join("");
+}
+</script>
+</body>
+</html>

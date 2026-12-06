@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Total Money Makeover, one page</title>
+<meta name="description" content="The Total Money Makeover on one page: Dave Ramsey's story, the debt snowball, the seven baby steps and what to question. A Pocket Atlas book summary, in our own words.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a friendly money explainer from the Pocket Atlas videos; plain words, short lines.
+   IDEA: the two pictures from the video: a house of cards built on borrowed notes, and a snowball that takes debts down one at a time.
+   PICTURE: left, a small "his own" base under a tall stack of borrowed notes; right, four debts smallest to largest with a growing snowball.
+   COLOUR and TYPE: the channel's gouache palette: sky teal ground, deep teal ink, tomato and mustard accents; Jost (Futura-like).
+   LAYOUT: sky band with title and picture, then the story, the snowball in four moves, seven baby steps in order, what to question, the one question. */
+:root{color-scheme:light dark;
+--sky:light-dark(#9cc9bd,#173431);--bg:light-dark(#fbf2dc,#10201e);--card:light-dark(#fffaf0,#1a2e2b);
+--ink:light-dark(#1d1a17,#f5e8c8);--teal:light-dark(#244e4a,#9cc9bd);--soft:light-dark(#5a5048,#c9bfa8);
+--tomato:light-dark(#c2401f,#ef7a5c);--mustard:#e9ae34;--line:light-dark(#e3d3ad,#2c4743);--board:light-dark(#f5e8c8,#22403c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Jost,Futura,"Avenir Next",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--teal);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--tomato);outline-offset:3px;border-radius:6px}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+.hero{background:var(--sky)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,4vw,56px);align-items:center}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 14px;color:var(--teal);font-weight:700;text-wrap:balance}
+h2{font-size:clamp(26px,3vw,34px);line-height:1.1;margin:0 0 12px;color:var(--teal);text-wrap:balance}
+h3{font-size:20px;line-height:1.25;margin:0 0 6px;color:var(--ink)}
+.lede{font-size:19px;margin:0 0 18px;max-width:34ch}
+.meta{font-size:15px;color:var(--teal);margin:0}
+.board{width:100%;height:auto;display:block}
+.board text{font-family:Jost,Futura,sans-serif}
+.prose{max-width:68ch}
+.moves{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:20px 0 0;padding:0;list-style:none;counter-reset:mv}
+.moves li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;counter-increment:mv}
+.moves li::before{content:counter(mv);display:block;font-weight:700;color:var(--tomato);font-size:15px}
+.lessons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:22px}
+.lesson{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.lesson .n{font-weight:700;color:var(--tomato);font-size:15px;margin:0 0 2px}
+.lesson p{margin:0}
+.lesson .ex{margin-top:10px;color:var(--soft);font-size:15px}
+.note{font-size:14px;color:var(--soft)}
+.question{background:var(--teal);color:var(--bg);border-radius:18px;padding:clamp(22px,4vw,40px)}
+.question h2{color:var(--bg)}
+.question p{font-size:clamp(22px,3vw,30px);line-height:1.25;margin:0;font-weight:500;max-width:28ch}
+.checks{display:grid;gap:14px;margin:18px 0 0;padding:0;list-style:none}
+.checks li{border-left:4px solid var(--mustard);padding:4px 0 4px 14px;max-width:70ch}
+footer{border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
+footer .links{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0 0 12px}
+footer a{display:inline-flex;min-height:44px;align-items:center}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.lede{max-width:none}.moves{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.lessons,.moves{grid-template-columns:minmax(0,1fr)}body{font-size:16px}}
+@media(prefers-reduced-motion:no-preference){.ball{animation:roll 4s ease-in-out infinite}
+@keyframes roll{0%,100%{transform:translateX(0)}50%{transform:translateX(10px)}}}
+</style>
+</head>
+<body>
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>The Total Money Makeover on one page</h1>
+      <p class="lede">Dave Ramsey's story, the debt snowball, the seven baby steps and the parts worth questioning, in our own words.</p>
+      <p class="meta">From Dave Ramsey's 2003 book · A Pocket Atlas book summary</p>
+    </div>
+    <svg class="board" viewBox="0 0 640 400" role="img" aria-labelledby="bt bd">
+      <title id="bt">A house of cards and a snowball</title>
+      <desc id="bd">Left: at 26, about one million dollars of his own under about three million borrowed, stacked like a house of cards. Right: four debts lined up from smallest to largest, with a snowball rolling into the smallest first.</desc>
+      <defs>
+        <g id="card"><rect x="-17" y="-26" width="34" height="52" rx="3" fill="#fffaf0" stroke="#1d1a17" stroke-width="1.5"/><rect x="-10" y="-17" width="14" height="5" fill="#c2401f"/><rect x="-10" y="-4" width="20" height="3" fill="#ddcda6"/><rect x="-10" y="4" width="20" height="3" fill="#ddcda6"/></g>
+      </defs>
+      <!-- the house of cards -->
+      <rect x="14" y="26" width="290" height="352" rx="18" fill="#244e4a" opacity=".18" transform="translate(6 8)"/>
+      <rect x="14" y="26" width="290" height="352" rx="18" fill="#f5e8c8"/>
+      <text x="34" y="62" font-size="22" font-weight="700" fill="#244e4a">1986: a house of cards</text>
+      <g transform="translate(159 300)">
+        <use href="#card" x="-78" y="0" transform="rotate(-12 -78 0)"/><use href="#card" x="-42" y="0" transform="rotate(12 -42 0)"/>
+        <use href="#card" x="-6" y="0" transform="rotate(-12 -6 0)"/><use href="#card" x="30" y="0" transform="rotate(12 30 0)"/>
+        <use href="#card" x="66" y="0" transform="rotate(-12 66 0)"/><use href="#card" x="102" y="0" transform="rotate(12 102 0)"/>
+        <use href="#card" x="-60" y="-56" transform="rotate(-12 -60 -56)"/><use href="#card" x="-24" y="-56" transform="rotate(12 -24 -56)"/>
+        <use href="#card" x="48" y="-56" transform="rotate(-12 48 -56)"/><use href="#card" x="84" y="-56" transform="rotate(12 84 -56)"/>
+        <use href="#card" x="-6" y="-112" transform="rotate(-12 -6 -112)"/><use href="#card" x="30" y="-112" transform="rotate(12 30 -112)"/>
+      </g>
+      <rect x="64" y="330" width="190" height="30" rx="4" fill="#3f8a5a"/>
+      <text x="159" y="351" font-size="15" font-weight="700" fill="#fffaf0" text-anchor="middle">HIS OWN: ABOUT $1M</text>
+      <text x="159" y="106" font-size="16" font-weight="700" fill="#c2401f" text-anchor="middle">BORROWED: ABOUT $3M</text>
+      <!-- the snowball -->
+      <rect x="336" y="26" width="290" height="352" rx="18" fill="#244e4a" opacity=".18" transform="translate(6 8)"/>
+      <rect x="336" y="26" width="290" height="352" rx="18" fill="#fffaf0"/>
+      <text x="356" y="62" font-size="22" font-weight="700" fill="#244e4a">The snowball</text>
+      <path d="M336 170 L626 330 L626 378 L336 378Z" fill="#e8eef0"/>
+      <rect x="380" y="164" width="40" height="36" fill="#8fb6c8" stroke="#1d1a17" stroke-width="1.5"/>
+      <rect x="436" y="186" width="52" height="48" fill="#8fb6c8" stroke="#1d1a17" stroke-width="1.5"/>
+      <rect x="500" y="212" width="58" height="62" fill="#8fb6c8" stroke="#1d1a17" stroke-width="1.5"/>
+      <rect x="564" y="240" width="56" height="80" fill="#8fb6c8" stroke="#1d1a17" stroke-width="1.5"/>
+      <text x="400" y="156" font-size="14" font-weight="700" fill="#244e4a" text-anchor="middle">1st</text>
+      <text x="592" y="232" font-size="14" font-weight="700" fill="#244e4a" text-anchor="middle">last</text>
+      <g class="ball"><circle cx="362" cy="176" r="16" fill="#f4f1ea" stroke="#1d1a17" stroke-width="1.5"/><circle cx="357" cy="171" r="4" fill="#ffffff"/></g>
+      <text x="356" y="356" font-size="15" fill="#5a5048">Smallest balance first,</text>
+      <text x="356" y="374" font-size="15" fill="#5a5048">whatever the rate.</text>
+    </svg>
+  </div>
+</header>
+
+<main>
+<section class="band">
+  <div class="wrap prose">
+    <h2>The story in thirty seconds</h2>
+    <p>Ramsey opens the book with his own fall. He started in real estate at 18. By 26 he had about $4 million of property, but his net worth was only a little over a million: the rest was borrowed, much of it short-term. He calls it a house of cards built on debt.</p>
+    <p>Then, he says, his banks were sold, and the new owners called in his notes. He had 90 days to repay millions. For about two and a half years he was sued and foreclosed on, with a toddler and a new baby at home. On 23 September 1988, at 28, he and his wife declared bankruptcy, on the day the sheriff was due to take their furniture, the crib included. He went looking for how money really works, and the plan he built became this book.</p>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>The debt snowball, in four moves</h2>
+    <p class="prose">Ramsey's method for Step 2. His debts came at him all at once; the snowball takes them down one at a time.</p>
+    <ol class="moves">
+      <li>List every debt except the house, from the smallest balance to the largest. Ignore the interest rates.</li>
+      <li>Pay the minimum on all of them, except the smallest.</li>
+      <li>Put every spare dollar on the smallest until it's gone.</li>
+      <li>Roll its whole payment into the next one, and keep going. Each payment gets bigger.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>The seven baby steps</h2>
+    <p class="prose">In the order the book sets them. These are Ramsey's views, summarised; the grey lines tie each one to his story.</p>
+    <div class="lessons" id="lessons"></div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap prose">
+    <h2>What to question</h2>
+    <ul class="checks">
+      <li><strong>Smallest first, or costliest first?</strong> Paying the highest interest rate first (often called the avalanche) usually costs less interest overall. Ramsey picks the smallest balance first on purpose: he argues the quick wins keep people going. If you are sure you'll stick with it, the maths favours the avalanche.</li>
+      <li><strong>Retirement waits.</strong> In his order, investing 15% for retirement (Step 4) comes after the consumer debts are gone. Many planners would not give up an employer's retirement match while paying off debt. Weigh that for your own situation.</li>
+      <li><strong>The bank story is his account.</strong> That his banks were sold and the new owners called his notes is Ramsey's own telling of 1986 to 1988; the bankruptcy date is on his company's site. The private loan papers aren't public.</li>
+      <li><strong>Written for the United States.</strong> The book's examples use American mortgages, credit and retirement accounts. Rules and products differ by country.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap question">
+    <h2>The one question to keep</h2>
+    <p>If every lender called its money tomorrow, how many days could you last?</p>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <p class="links">
+      <a href="https://www.youtube.com/@pocketatlasmoney">Watch the story on YouTube</a>
+      <a href="https://www.instagram.com/pocketatlashq/">Instagram</a>
+      <a href="https://www.facebook.com/pocketatlas.money">Facebook</a>
+    </p>
+    <p>Book summary, not financial advice. Written in our own words from <em>The Total Money Makeover</em> by Dave Ramsey (2003). Pocket Atlas is not affiliated with the author or publisher. Facts checked against Ramsey Solutions' own pages and public records in December 2026.</p>
+  </div>
+</footer>
+
+<script>
+{
+  const steps = [
+    ["Save $1,000", "A starter emergency fund, before anything else. A small cushion, so the next surprise doesn't become a new loan.", "He had no cushion when the notes were called."],
+    ["Pay off all debt except the house", "Use the debt snowball: smallest balance first, whatever the rate, rolling each payment into the next.", "His debts came for him all at once; the snowball takes them one at a time."],
+    ["Save 3 to 6 months of expenses", "A full emergency fund, so a lost job or a big repair doesn't send you back to borrowing.", "The ninety days he never had."],
+    ["Invest 15% for retirement", "Put 15% of household income into retirement saving.", "Only once the consumer debt is gone."],
+    ["Save for the children's college", "Set money aside for the kids' education.", "The baby whose crib the sheriff came for, grown up."],
+    ["Pay off your home early", "Throw extra at the mortgage until the house is yours outright.", "The one house no bank can call."],
+    ["Build wealth and give", "Keep investing, live on what you've built, and give generously.", "The end of the climb that started with $1,000."]
+  ];
+  document.getElementById("lessons").innerHTML = steps.map(([t, p, ex], i) =>
+    `<article class="lesson"><p class="n">Baby step ${i + 1}</p><h3>${t}</h3><p>${p}</p><p class="ex">${ex}</p></article>`).join("");
+}
+</script>
+</body>
+</html>
